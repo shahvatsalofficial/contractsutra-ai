@@ -11,3 +11,5 @@
 - [ ] Human owner expressly approves publishing to GitHub/npm
 
 A checked box requires actual artifacts and approver. Never auto-complete this checklist from simulated tests.
+
+Track work in JIRA project `OSC` only. Comment the `OSC` issue after merge or release. Transition to Done only when acceptance is true. Do not use ClickUp.
